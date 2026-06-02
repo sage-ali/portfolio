@@ -36,9 +36,29 @@ export default function Contributions() {
             </span>
           </div>
         </div>
-        <blockquote className="text-sm text-zinc-400 leading-relaxed border-l-2 border-teal-400/40 pl-4 italic">
+        <blockquote className="text-sm text-zinc-400 leading-relaxed border-l-2 border-teal-400/40 pl-4 italic mb-5">
           "{scoresheet.reviewNote}"
         </blockquote>
+
+        {/* score breakdown */}
+        <div className="grid sm:grid-cols-2 gap-x-8 gap-y-2.5">
+          {scoresheet.breakdown.map(({ label, score, max }) => (
+            <div key={label}>
+              <div className="flex justify-between text-xs mb-1">
+                <span className="text-zinc-400">{label}</span>
+                <span className="font-mono text-zinc-500">
+                  {score}<span className="text-zinc-700">/{max}</span>
+                </span>
+              </div>
+              <div className="h-1 w-full rounded-full bg-zinc-800">
+                <div
+                  className="h-1 rounded-full bg-teal-400/70"
+                  style={{ width: `${(score / max) * 100}%` }}
+                />
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
 
       {/* featured PRs */}

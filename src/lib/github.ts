@@ -60,4 +60,13 @@ export const scoresheet = {
   recognition: "Top Performer — @Ali.A",
   reviewNote:
     "You anchor the load-bearing infrastructure. PR #35 (889 lines, 22 tests) is the most substantial single contribution on the team. Code quality is clean: no any types, service layer properly separated from controllers.",
+  breakdown: [
+    { label: "Engineering Quality", score: 16, max: 20 },
+    { label: "Testing",             score: 16, max: 20 },
+    { label: "Edge Case Handling",  score: 13, max: 15 },
+    { label: "Architecture & Scalability", score: 13, max: 15 },
+    { label: "Production Readiness", score: 9, max: 10 },
+    { label: "Reliability & Observability", score: 7, max: 10 },
+    { label: "Collaboration + Docs", score: 6, max: 10 },
+  ],
 };
