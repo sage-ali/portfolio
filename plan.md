@@ -1,6 +1,7 @@
 # Portfolio Build Plan
 
 ## Stack
+
 - **Framework**: Next.js 15 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS + shadcn/ui
@@ -12,12 +13,14 @@
 ## Sections (top to bottom)
 
 ### 1. Navbar
+
 - Name/logo on the left
 - Nav links on the right: About, Projects, Deep Dive, Contributions, Contact
 - Sticky, minimal, no hamburger menu on desktop
 - Mobile: collapsible
 
 ### 2. Hero
+
 - Full name: **Sage Ali**
 - Title: **Full Stack Engineer**
 - Location/timezone: **Lagos, Nigeria · WAT (UTC+1)**
@@ -26,6 +29,7 @@
 - Dark theme, faint grid background
 
 ### 3. About + Backend Skills (evidence-linked)
+
 - Short paragraph: full stack engineer, HNG XIV internship (FE + BE tracks), what you bring
 - Skills section is NOT a tag cloud — each skill is listed with the project that proves it:
 
@@ -41,7 +45,9 @@
 | WebSockets | FE2 E2E Chat |
 
 ### 4. HNG Projects
+
 Five cards. Each card has:
+
 - Project name + one-line description
 - Tech stack tags
 - **"What I built"** — 2-3 bullet points on personal contribution
@@ -56,6 +62,7 @@ Five cards. Each card has:
 | 5 | E2E Encrypted Chat | Real-time chat with Web Crypto encryption | Key generation/exchange, encrypt/decrypt pipeline, WebSocket integration |
 
 ### 5. Featured Project Deep Dive — Insighta API
+
 This is the most technically substantial BE project. Goes deeper than a card:
 
 - **The problem**: HNG needed a backend service to store, query, and classify intelligence profiles at scale, with support for natural-language queries and bulk CSV imports
@@ -69,6 +76,7 @@ This is the most technically substantial BE project. Goes deeper than a card:
 - **Proof**: GitHub link to repo
 
 ### 6. GitHub Contributions — Flowbrand API
+
 - Title: "Team Product Contribution"
 - Context: "Built features on **Flowbrand** — a production API serving the HNG cohort's team product. Worked alongside other engineers with PR reviews, branch discipline, and real merge cycles."
 - Fetch merged PRs from GitHub API server-side:
@@ -79,7 +87,9 @@ This is the most technically substantial BE project. Goes deeper than a card:
 - Link to full commit history
 
 ### 7. Learning Reflection
+
 Short section (4-6 sentences), honest and specific:
+
 - What changed about how you design APIs from stage 0 to stage 3
 - One specific mistake you made and what you learned from it
 - What you'd do differently now
@@ -87,9 +97,10 @@ Short section (4-6 sentences), honest and specific:
 *Content to be written by the user — placeholder in code, filled before final deploy.*
 
 ### 8. Contact
+
 - "Open to backend and fullstack engineering roles."
 - Email · GitHub · LinkedIn — large, easy to click
-- Email: dejibrandnew@gmail.com
+- Email: <aliagboola1@gmail.com>
 - GitHub: github.com/sage-ali
 
 ---
@@ -138,6 +149,7 @@ src/
 ---
 
 ## Design Decisions
+
 - **Dark theme by default** — suits a developer portfolio, no theme toggle needed
 - **No animations in first pass** — ship clean, add motion in commit #8
 - **GitHub API called server-side** (Next.js Server Component) — no CORS, can add token via env var
