@@ -18,7 +18,7 @@ export default function Hero() {
       {/* fade to background at bottom */}
       <div className="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-background" />
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6 py-24 w-full">
+      <div className="relative z-10 max-w-6xl mx-auto px-6 py-16 sm:py-24 w-full">
         <div className="max-w-3xl">
           {/* location badge */}
           <span className="inline-flex items-center gap-2 font-mono text-xs text-zinc-500 border border-zinc-800 rounded-full px-3 py-1.5 mb-10">
@@ -27,10 +27,9 @@ export default function Hero() {
           </span>
 
           {/* name */}
-          <h1 className="text-7xl sm:text-8xl font-bold tracking-tight leading-none mb-6">
+          <h1 className="text-6xl sm:text-7xl lg:text-8xl font-bold tracking-tight leading-none mb-6">
             Sage
-            <br />
-            Ali<span className="text-teal-400">.</span>
+            <span className="text-teal-400">.</span>
           </h1>
 
           {/* title */}

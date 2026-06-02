@@ -40,11 +40,11 @@ const concepts = [
 
 export default function Reflection() {
   return (
-    <section id="reflection" className="py-24 max-w-6xl mx-auto px-6">
+    <section id="reflection" className="py-16 max-w-6xl mx-auto px-6">
       <h2 className="text-5xl sm:text-6xl font-bold tracking-tight mb-4">
         Reflection<span className="text-teal-400">.</span>
       </h2>
-      <p className="text-zinc-500 mb-16 max-w-xl">
+      <p className="text-zinc-500 mb-10 max-w-xl">
         What changed during HNG XIV — honest and specific.
       </p>
 

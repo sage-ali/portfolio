@@ -31,9 +31,9 @@ const skills = [
 
 export default function About() {
   return (
-    <section id="about" className="py-24 max-w-6xl mx-auto px-6">
+    <section id="about" className="py-16 max-w-6xl mx-auto px-6">
       {/* section heading */}
-      <h2 className="text-5xl sm:text-6xl font-bold tracking-tight mb-16">
+      <h2 className="text-5xl sm:text-6xl font-bold tracking-tight mb-10">
         About<span className="text-teal-400">.</span>
       </h2>
 

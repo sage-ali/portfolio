@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/5 py-8 mt-24">
+    <footer className="border-t border-white/5 py-8 mt-8">
       <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-zinc-500">
         <span className="font-medium text-zinc-400">
           Sage<span className="text-teal-400">/</span>

@@ -15,9 +15,23 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ali — Full Stack Engineer",
+  title: "Sage  — Full Stack Engineer",
   description:
-    "Full stack engineer specialising in NestJS, Next.js, and TypeScript. HNG XIV intern — FE & BE tracks.",
+    "Full stack engineer specialising in NestJS, Next.js, and TypeScript. HNG XIV top performer — FE & BE tracks. Based in Lagos, Nigeria.",
+  metadataBase: new URL("https://sage-ali.vercel.app"),
+  openGraph: {
+    title: "Sage  — Full Stack Engineer",
+    description:
+      "Full stack engineer specialising in NestJS, Next.js, and TypeScript. HNG XIV top performer — FE & BE tracks.",
+    type: "website",
+    locale: "en_GB",
+  },
+  twitter: {
+    card: "summary",
+    title: "Sage  — Full Stack Engineer",
+    description:
+      "Full stack engineer specialising in NestJS, Next.js, and TypeScript. HNG XIV top performer.",
+  },
 };
 
 export default function RootLayout({
