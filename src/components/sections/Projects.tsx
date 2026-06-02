@@ -1,24 +1,46 @@
+"use client";
+
 import Link from "next/link";
+import { motion } from "framer-motion";
+import { fadeUp, stagger, viewportOnce } from "@/lib/motion";
 import { projects } from "@/data/projects";
 
 export default function Projects() {
   return (
     <section id="projects" className="py-6 max-w-6xl mx-auto px-6">
-      <h2 className="text-5xl sm:text-6xl font-bold tracking-tight mb-4">
+      <motion.h2
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+        className="text-5xl sm:text-6xl font-bold tracking-tight mb-4"
+      >
         Projects<span className="text-teal-400">.</span>
-      </h2>
-      <p className="text-zinc-500 mb-10 max-w-xl">
+      </motion.h2>
+      <motion.p
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+        className="text-zinc-500 mb-10 max-w-xl"
+      >
         Work I built during HNG XIV — each one shipped under a real deadline
         with a real review process.
-      </p>
+      </motion.p>
 
-      <div className="grid md:grid-cols-2 gap-6">
+      <motion.div
+        className="grid md:grid-cols-2 gap-6"
+        variants={stagger(0.1)}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+      >
         {projects.map((project) => (
-          <article
+          <motion.article
             key={project.id}
+            variants={fadeUp}
             className="group flex flex-col border border-zinc-800 rounded-2xl p-6 hover:border-zinc-700 transition-colors"
           >
-            {/* number + name */}
             <div className="flex items-start justify-between mb-4">
               <span className="font-mono text-xs text-teal-400">
                 {project.id}
@@ -52,7 +74,6 @@ export default function Projects() {
               {project.description}
             </p>
 
-            {/* what I built */}
             <ul className="space-y-1.5 mb-6 flex-1">
               {project.built.map((item) => (
                 <li key={item} className="flex items-start gap-2 text-sm text-zinc-400">
@@ -62,7 +83,6 @@ export default function Projects() {
               ))}
             </ul>
 
-            {/* stack tags */}
             <div className="flex flex-wrap gap-2 pt-4 border-t border-zinc-800">
               {project.stack.map((tag) => (
                 <span
@@ -73,9 +93,9 @@ export default function Projects() {
                 </span>
               ))}
             </div>
-          </article>
+          </motion.article>
         ))}
-      </div>
+      </motion.div>
     </section>
   );
 }

@@ -1,3 +1,8 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { fadeUp, stagger, viewportOnce } from "@/lib/motion";
+
 const reflections = [
   {
     label: "How my API design changed",
@@ -41,43 +46,75 @@ const concepts = [
 export default function Reflection() {
   return (
     <section id="reflection" className="py-6 max-w-6xl mx-auto px-6">
-      <h2 className="text-5xl sm:text-6xl font-bold tracking-tight mb-4">
+      <motion.h2
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+        className="text-5xl sm:text-6xl font-bold tracking-tight mb-4"
+      >
         Reflection<span className="text-teal-400">.</span>
-      </h2>
-      <p className="text-zinc-500 mb-10 max-w-xl">
+      </motion.h2>
+      <motion.p
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+        className="text-zinc-500 mb-10 max-w-xl"
+      >
         What changed during HNG XIV — honest and specific.
-      </p>
+      </motion.p>
 
-      <div className="grid md:grid-cols-2 gap-6 mb-12">
+      <motion.div
+        className="grid md:grid-cols-2 gap-6 mb-12"
+        variants={stagger(0.09)}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+      >
         {reflections.map(({ label, body }) => (
-          <div
+          <motion.div
             key={label}
+            variants={fadeUp}
             className="p-6 rounded-2xl border border-zinc-800 space-y-3"
           >
             <p className="text-xs font-mono text-teal-400 uppercase tracking-widest">
               {label}
             </p>
             <p className="text-zinc-400 text-sm leading-relaxed">{body}</p>
-          </div>
+          </motion.div>
         ))}
-      </div>
+      </motion.div>
 
       {/* concepts gained strip */}
-      <div className="p-5 rounded-2xl border border-zinc-800/50 bg-zinc-900/20">
+      <motion.div
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+        className="p-5 rounded-2xl border border-zinc-800/50 bg-zinc-900/20"
+      >
         <p className="text-xs font-mono text-zinc-500 uppercase tracking-widest mb-4">
           Concepts gained
         </p>
-        <div className="flex flex-wrap gap-2">
+        <motion.div
+          className="flex flex-wrap gap-2"
+          variants={stagger(0.05)}
+          initial="hidden"
+          whileInView="show"
+          viewport={viewportOnce}
+        >
           {concepts.map((c) => (
-            <span
+            <motion.span
               key={c}
+              variants={fadeUp}
               className="font-mono text-xs text-zinc-400 border border-zinc-800 rounded-md px-2.5 py-1"
             >
               {c}
-            </span>
+            </motion.span>
           ))}
-        </div>
-      </div>
+        </motion.div>
+      </motion.div>
     </section>
   );
 }

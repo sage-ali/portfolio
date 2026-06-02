@@ -1,3 +1,8 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { fadeUp, stagger, viewportOnce } from "@/lib/motion";
+
 const links = [
   {
     label: "Email",
@@ -15,18 +20,37 @@ const links = [
 export default function Contact() {
   return (
     <section id="contact" className="py-6 max-w-6xl mx-auto px-6">
-      <h2 className="text-5xl sm:text-6xl font-bold tracking-tight mb-4">
+      <motion.h2
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+        className="text-5xl sm:text-6xl font-bold tracking-tight mb-4"
+      >
         Contact<span className="text-teal-400">.</span>
-      </h2>
-      <p className="text-zinc-500 mb-16 max-w-md">
+      </motion.h2>
+      <motion.p
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+        className="text-zinc-500 mb-16 max-w-md"
+      >
         Open to backend and fullstack engineering roles. If you're building
         something and need someone who ships, reach out.
-      </p>
+      </motion.p>
 
-      <div className="flex flex-col sm:flex-row gap-4">
+      <motion.div
+        className="flex flex-col sm:flex-row gap-4"
+        variants={stagger(0.12)}
+        initial="hidden"
+        whileInView="show"
+        viewport={viewportOnce}
+      >
         {links.map(({ label, value, href, external }) => (
-          <a
+          <motion.a
             key={label}
+            variants={fadeUp}
             href={href}
             {...(external
               ? { target: "_blank", rel: "noopener noreferrer" }
@@ -44,9 +68,9 @@ export default function Contact() {
             <span className="text-zinc-600 group-hover:text-zinc-300 transition-colors text-lg">
               ↗
             </span>
-          </a>
+          </motion.a>
         ))}
-      </div>
+      </motion.div>
     </section>
   );
 }
