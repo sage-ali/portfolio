@@ -40,7 +40,7 @@ const concepts = [
 
 export default function Reflection() {
   return (
-    <section id="reflection" className="py-16 max-w-6xl mx-auto px-6">
+    <section id="reflection" className="py-6 max-w-6xl mx-auto px-6">
       <h2 className="text-5xl sm:text-6xl font-bold tracking-tight mb-4">
         Reflection<span className="text-teal-400">.</span>
       </h2>
